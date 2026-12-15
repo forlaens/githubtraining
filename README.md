@@ -19,10 +19,6 @@ You have made a **commit**: a saved change in your own copy. The shared training
 
 Need help? Tell Tobias which step you are on, in speech or chat.
 
-## Try one more change (optional)
-
-In `practice.md`, change the heading `Contributing to the community` to `My GitHub practice`. Preview and save another commit.
-
 ## Share your change (optional)
 
 A **pull request** proposes adding your saved change to the shared repo. Ask Tobias to walk through this with you after the exercise.
