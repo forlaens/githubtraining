@@ -1,6 +1,6 @@
 # Contributing to the community
 
-Everyone is welcome to make a contributon.
+Everyone is welcome to make a contribution.
 
 Learn more about the [Nordic Accessibility Community Group](https://www.w3.org/community/nordic-accessibility/).
 
