@@ -4,10 +4,10 @@ Make one small text change and save it on GitHub. You only need a browser and a 
 
 ## Try it
 
-Sign in, and keep these instructions open in another tab.
+Sign in. Keep these instructions open, and do the exercise in a second tab.
 
-1. **Make your own copy.** Select **Fork** at the top of this page, choose your own account, and select **Create fork**. If you already have a copy, open it.
-2. **Open the file.** Check that your username appears beside `github-training` at the top. Open [`practice.md`](practice.md), then select **Edit this file** (the pencil).
+1. **Make your own copy.** In your second tab, select **Fork** at the top of the repository, choose your own account, and select **Create fork**. If you already have a copy, open it.
+2. **Open the file.** Check that your username appears beside `github-training` at the top. In your fork's file list, open `practice.md`, then select **Edit this file** (the pencil).
 3. **Correct one word.** Change `contributon` to `contribution`. Leave the rest unchanged.
 4. **Preview.** Select **Preview** and read the corrected sentence.
 5. **Save.** Select **Commit changes…**. Enter `Correct contribution spelling` as the message. Keep **Commit directly to the main branch** selected in your own copy, then select **Commit changes**.
@@ -16,7 +16,3 @@ Sign in, and keep these instructions open in another tab.
 You have made a **commit**: a saved change in your own copy. The shared training repo stays unchanged.
 
 Need help? Tell Tobias which step you are on, in speech or chat.
-
-## Share your change (optional)
-
-A **pull request** proposes adding your saved change to the shared repo. Ask Tobias to walk through this with you after the exercise.
