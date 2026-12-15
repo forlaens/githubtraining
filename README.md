@@ -1,6 +1,6 @@
 # GitHub practice
 
-Correct one word in `practice.md`, save it on a new branch in your own fork, and open a pull request for a maintainer to review.
+Correct one word in `practice.md`, open a pull request, and check that your change looks right.
 
 You only need a browser and a GitHub account.
 
@@ -42,24 +42,20 @@ Sign in to GitHub.
 
    ![New-branch option selected, branch name fix-practice-spelling entered, and Propose changes button outlined in yellow.](images/new-branch.jpg)
 
-6. **Check where your pull request will go.** GitHub opens a comparison page. Select **compare across forks** if the repository selectors are hidden.
+6. **Create your pull request.** GitHub opens a comparison page. Use **TobiasNyhuus/github-training** and **main** as the base, and your fork’s **fix-practice-spelling** branch as the comparison. Select **compare across forks** if the repository selectors are hidden.
 
-   Set **base repository** to **TobiasNyhuus/github-training** and **base** to **main**. Set **head repository** to **your own fork** and **compare** to **fix-practice-spelling**.
-
-   ![Example comparison page with the base repository and branch controls outlined on the left and the head repository and branch controls outlined on the right.](images/pull-request-comparison.jpg)
-
-   Scroll down to the file comparison. Check that `practice.md` is the only changed file and that `contributon` becomes `contribution`, with no other changes.
-
-7. **Open your pull request.** In **Add a title**, write a short title in your own words. In **Add a description**, explain what you changed and why. If the form is not shown yet, select **Create pull request** above the comparison to open it.
+   Select **Create pull request** to open the form. Write your own short title and explain what you changed and why.
 
    Select the green **Create pull request** button in the completed form. GitHub opens your request with its own number and **Conversation** page.
 
    ![Example pull-request form with a title and an explanation of the spelling correction. The final Create pull request button is outlined in yellow.](images/create-pull-request.jpg)
 
-## What happens next
+7. **Check your pull request yourself.** Read your title and description. Do they explain the correction?
 
-You have opened a **pull request**: a proposal for a maintainer to review. The training repository's `main` stays unchanged until the request is approved and merged.
+   Open **Files changed**. Check that only `practice.md` changed and that `contributon` became `contribution`. Look for any unintended changes.
 
-**Erik or Tobias reviews your request.** They may approve it or ask you to make a change. Only a maintainer merges an approved request. The training repository requires a pull request and at least one approving maintainer review before `main` can change.
+You have created and checked your pull request. **That completes the exercise.** Leave it open.
 
-For this exercise, leave your pull request open. Opening it completes the exercise; merging is not required, so the spelling exercise stays available to everyone.
+## What happens next in real work
+
+**Tobias or Erik** would review your pull request, ask for changes if needed, approve it, and merge it.
