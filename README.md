@@ -2,8 +2,6 @@
 
 Make one small text change and save it on GitHub. You only need a browser and a GitHub account.
 
-Practice repo: [is.gd/nordicpractice](https://is.gd/nordicpractice).
-
 ## Try it
 
 Sign in, and keep these instructions open in another tab.
